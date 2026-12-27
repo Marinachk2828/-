@@ -202,6 +202,12 @@ footer{background:transparent;color:#cfe9f2;border-top:1px solid rgba(255,255,25
 .prin p{margin:0;color:var(--muted)}
 @media (max-width:900px){.prin-grid{grid-template-columns:1fr}}
 @media (max-width:900px){section{padding:22px 0}section>.wrap{padding:36px 22px;border-radius:24px}.hero>.wrap{padding-top:22px}.brand img{height:52px}}
+.cmp-wrap{overflow-x:auto}.cmp{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.cmp caption{caption-side:top;font-family:"Rubik",sans-serif;font-weight:800;font-size:clamp(22px,3.4vw,30px);color:var(--sea-dark);padding:0 0 14px;text-align:center}
+.cmp th{font-family:"Rubik",sans-serif;font-size:clamp(18px,2.6vw,24px);font-weight:800;color:#fff;padding:16px 12px;text-align:center;width:50%}
+.cmp .c-tr{background:var(--sea-deep)}.cmp .c-ba{background:#c75a22}
+.cmp td{padding:16px 14px;text-align:center;font-weight:600;font-size:17px;border-top:1px solid var(--line);color:var(--text)}
+.cmp td:first-child{border-left:1px solid var(--line);background:#f2f9fb}.cmp td:last-child{background:#fff6f0}
 </style>
 </head>
 <body>
@@ -241,10 +247,7 @@ footer{background:transparent;color:#cfe9f2;border-top:1px solid rgba(255,255,25
 <section class="vs"><div class="wrap">
 <h2 class="sec-title">אילוף הוא חלק קטן. <span class="accent">אימון הוא הסיפור כולו.</span></h2>
 <p class="sec-sub">כלב יכול לדעת לשבת ולתת יד ועדיין להתקשות להירגע. אילוף מלמד פקודות, אימון משנה את אורח החיים והקשר, בשפה שהכלב מבין.</p>
-<div class="vs-grid">
-<article class="vs-card vs-plain"><h3>כלב מאולף</h3><p>מבצע פקודות כי מחכה לו חטיף או כי הוא חושש מתיקון. ומה קורה כשהחטיף נגמר?</p></article>
-<article class="vs-card vs-good"><h3>כלב מאוזן</h3><p>מקשיב כי יש חיבור, אנרגיה נכונה ומנהיגות ברורה. הוא בטוח, רגוע, ופשוט חי איתכם.</p></article>
-</div>
+<div class="cmp-wrap"><table class="cmp"><caption>איזה כלב יש לכם?</caption><thead><tr><th scope="col" class="c-tr">כלב מאולף</th><th scope="col" class="c-ba">כלב מאוזן</th></tr></thead><tbody><tr><td>יודע לבצע פקודות</td><td>מסוגל להירגע</td></tr><tr><td>למד התנהגויות רצויות</td><td>מקבל מענה לצרכיו</td></tr><tr><td>מגיב להנחיות</td><td>מסוגל לווסת את עצמו</td></tr><tr><td>יכול להימנע מהתנהגות מסוימת</td><td>מתמודד טוב יותר עם סביבתו</td></tr><tr><td>מבצע משימות</td><td>מקיים מערכת יחסים עם הבעלים שלו</td></tr></tbody></table></div>
 <p class="vs-foot">בלי תלות בחטיפים, בתיקונים או בעזרים חיצוניים.</p>
 </div></section>
 <svg class="wave flip" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" style="background:#eef8fa"><path d="M0,42 C240,78 480,6 720,34 C960,62 1200,14 1440,40 L1440,70 L0,70 Z" fill="#e0f1f5"/></svg>
